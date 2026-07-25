@@ -1,6 +1,6 @@
 # Ahmed Fawaz
 
-MBBCh candidate (Oct 2026) building clinically defensible ML — validation under distribution shift, model explainability (SHAP / Grad-CAM / Integrated Gradients), and TRIPOD+AI-aligned reporting.
+MBBCh candidate (Oct 2026) building clinically defensible ML — validation under distribution shift, model explainability (SHAP / Grad-CAM / Integrated Gradients), and AI-aligned reporting.
 
 ## What I work on
 
